@@ -18,7 +18,7 @@ const program = new Command();
 program
   .description("A CLI for the WeatherLink Live API.")
   .name("wlbot")
-  .version('1.3.17')
+  .version('1.3.18')
   .usage('<command>');
 
 const metadata = program.command("metadata")
