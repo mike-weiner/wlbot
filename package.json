@@ -1,6 +1,6 @@
 {
   "name": "wlbot",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "A command-line client for the Davis Instruments WeatherLink v2 API.",
   "keywords": [
     "Davis Instruments",
