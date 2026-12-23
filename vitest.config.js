@@ -9,17 +9,10 @@ export default defineConfig({
         branches: 95,
         functions: 95,
         lines: 95,
-        statements: -30,
+        statements: 95,
       },
-      include: ['**/*.{js,jsx}'],
-      exclude: [
-        '**/node_modules/**',
-        '**/coverage/**',
-        'vitest.config.js',
-        'index.js'
-      ],
+      include: ['src/**/*.js'],
     },
-    setupFiles: ['./.vitest/setEnvVars.js'],
-    globals: false
+    globals: false,
   },
 });

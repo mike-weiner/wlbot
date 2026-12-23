@@ -45,12 +45,6 @@ jobs:
           NEW_VERSION=$(npm version "$VERSION_TYPE" --no-git-tag-version)
           echo "new_version=$NEW_VERSION" >> $GITHUB_OUTPUT
 
-      - name: Bump index.js Version
-        run: |
-          NEW_VERSION=${{ steps.bump_version.outputs.new_version }}
-          VERSION_STR=${NEW_VERSION#v}
-          sed -i "s/^\([[:space:]]*\)\.version('.*')/\1.version('$VERSION_STR')/" index.js
-
       - name: Commit Changes and Push Branch
         run: |
           NEW_VERSION=${{ steps.bump_version.outputs.new_version }}
@@ -62,7 +56,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           
           git checkout -b "$BRANCH"
-          git add index.js package.json package-lock.json
+          git add package.json package-lock.json
           git commit -m "chore: Bump version to $VERSION_STR"
           git push origin "$BRANCH"
 
