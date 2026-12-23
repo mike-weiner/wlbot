@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 (unreleased)
+## 2.0.0
 
 wlbot 2.0 restructures the CLI around three ideas: every command works the same way, output is predictable enough to script against, and the CLI covers the whole WeatherLink v2 API.
 
